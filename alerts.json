@@ -1,4 +1,11 @@
 {
- "alerts": [],
- "updated_at": 1797929320
+ "alerts": [
+  {
+   "buyer": "",
+   "conversation_id": "267898771099340057",
+   "seen_at": 1797929443,
+   "unread_count": 1
+  }
+ ],
+ "updated_at": 1797929443
 }
